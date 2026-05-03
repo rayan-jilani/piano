@@ -1,0 +1,53 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1a1a1a;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.piano {
+    display: flex;
+    position: relative;
+}
+
+.key {
+    width: 60px;
+    height: 250px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 0 0 8px 8px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 20px;
+    font-weight: bold;
+    transition: background 0.1s, transform 0.05s;
+    user-select: none;
+}
+
+.key.black {
+    width: 40px;
+    height: 150px;
+    background: #333;
+    color: #fff;
+    margin: 0 -20px;
+    z-index: 2;
+    border-radius: 0 0 5px 5px;
+}
+
+/* Visual feedback for clicking or pressing keys */
+.key:active,
+.key.active {
+    background: #ddd;
+    box-shadow: inset 0 5px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(2px);
+}
+
+.key.black:active,
+.key.black.active {
+    background: #555;
+}
